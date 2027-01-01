@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_elephant_01",
+  "title": "Elephant",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        540,
+        400
+      ],
+      "radius": 190,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "head",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        360,
+        300
+      ],
+      "radius": 125,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "ear",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 3,
+      "center": [
+        285,
+        310
+      ],
+      "radius": 100,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "trunk",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 4,
+      "points": [
+        [
+          350,
+          330
+        ],
+        [
+          405,
+          340
+        ],
+        [
+          400,
+          520
+        ],
+        [
+          350,
+          580
+        ],
+        [
+          315,
+          540
+        ],
+        [
+          350,
+          480
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "leg",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 5,
+      "rect": [
+        455,
+        470,
+        70,
+        150
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "leg2",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 6,
+      "rect": [
+        610,
+        470,
+        70,
+        150
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "eye",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        345,
+        275
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "tusk",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          335,
+          390
+        ],
+        [
+          290,
+          445
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        540,
+        400
+      ],
+      "radius": 190,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "head-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        360,
+        300
+      ],
+      "radius": 125,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "ear-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        285,
+        310
+      ],
+      "radius": 100,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "trunk-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          350,
+          330
+        ],
+        [
+          405,
+          340
+        ],
+        [
+          400,
+          520
+        ],
+        [
+          350,
+          580
+        ],
+        [
+          315,
+          540
+        ],
+        [
+          350,
+          480
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "leg-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        455,
+        470,
+        70,
+        150
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "leg2-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        610,
+        470,
+        70,
+        150
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    }
+  ]
+}

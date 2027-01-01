@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_cheetah_01",
+  "title": "Cheetah",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 1,
+      "points": [
+        [
+          170,
+          430
+        ],
+        [
+          300,
+          300
+        ],
+        [
+          620,
+          320
+        ],
+        [
+          760,
+          440
+        ],
+        [
+          650,
+          540
+        ],
+        [
+          280,
+          530
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "head",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        220,
+        300
+      ],
+      "radius": 95,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "leg1",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          300,
+          480
+        ],
+        [
+          355,
+          480
+        ],
+        [
+          350,
+          620
+        ],
+        [
+          290,
+          620
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "leg2",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 4,
+      "points": [
+        [
+          560,
+          480
+        ],
+        [
+          615,
+          480
+        ],
+        [
+          630,
+          620
+        ],
+        [
+          570,
+          620
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "eye",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        220,
+        290
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "tail",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          700,
+          430
+        ],
+        [
+          870,
+          350
+        ],
+        [
+          900,
+          260
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 12
+    },
+    {
+      "id": "spot1",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        390,
+        390
+      ],
+      "radius": 18,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 7
+    },
+    {
+      "id": "spot2",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        520,
+        420
+      ],
+      "radius": 16,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 7
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          170,
+          430
+        ],
+        [
+          300,
+          300
+        ],
+        [
+          620,
+          320
+        ],
+        [
+          760,
+          440
+        ],
+        [
+          650,
+          540
+        ],
+        [
+          280,
+          530
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "head-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        220,
+        300
+      ],
+      "radius": 95,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "leg1-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          300,
+          480
+        ],
+        [
+          355,
+          480
+        ],
+        [
+          350,
+          620
+        ],
+        [
+          290,
+          620
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "leg2-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          560,
+          480
+        ],
+        [
+          615,
+          480
+        ],
+        [
+          630,
+          620
+        ],
+        [
+          570,
+          620
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    }
+  ]
+}

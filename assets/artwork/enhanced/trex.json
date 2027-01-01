@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "founding_trex_01",
+  "title": "T-Rex",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 1,
+      "points": [
+        [
+          150,
+          485
+        ],
+        [
+          220,
+          350
+        ],
+        [
+          380,
+          285
+        ],
+        [
+          560,
+          300
+        ],
+        [
+          700,
+          370
+        ],
+        [
+          790,
+          455
+        ],
+        [
+          690,
+          530
+        ],
+        [
+          430,
+          545
+        ],
+        [
+          250,
+          530
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "head",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 2,
+      "points": [
+        [
+          570,
+          275
+        ],
+        [
+          760,
+          260
+        ],
+        [
+          900,
+          330
+        ],
+        [
+          850,
+          405
+        ],
+        [
+          675,
+          405
+        ],
+        [
+          590,
+          360
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          150,
+          485
+        ],
+        [
+          220,
+          350
+        ],
+        [
+          380,
+          285
+        ],
+        [
+          560,
+          300
+        ],
+        [
+          700,
+          370
+        ],
+        [
+          790,
+          455
+        ],
+        [
+          690,
+          530
+        ],
+        [
+          430,
+          545
+        ],
+        [
+          250,
+          530
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "head-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          570,
+          275
+        ],
+        [
+          760,
+          260
+        ],
+        [
+          900,
+          330
+        ],
+        [
+          850,
+          405
+        ],
+        [
+          675,
+          405
+        ],
+        [
+          590,
+          360
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "arm",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 3,
+      "center": [
+        610,
+        425
+      ],
+      "radius": 35,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "arm-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        610,
+        425
+      ],
+      "radius": 35,
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "eye",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        790,
+        320
+      ],
+      "radius": 14,
+      "stroke": "#543025",
+      "strokeWidth": 5,
+      "fill": "#543025"
+    },
+    {
+      "id": "tail",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          260,
+          365
+        ],
+        [
+          115,
+          260
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 16
+    },
+    {
+      "id": "tooth1",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          830,
+          365
+        ],
+        [
+          815,
+          390
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "tooth2",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          800,
+          370
+        ],
+        [
+          785,
+          395
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 6
+    }
+  ]
+}

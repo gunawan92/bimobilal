@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_cat_01",
+  "title": "Cat",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        500,
+        450
+      ],
+      "radius": 150,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "head",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        500,
+        260
+      ],
+      "radius": 120,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "ear1",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          410,
+          190
+        ],
+        [
+          420,
+          80
+        ],
+        [
+          475,
+          175
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "ear2",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 4,
+      "points": [
+        [
+          525,
+          175
+        ],
+        [
+          580,
+          80
+        ],
+        [
+          590,
+          200
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "belly",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 5,
+      "center": [
+        500,
+        470
+      ],
+      "radius": 75,
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "eye1",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        460,
+        245
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "eye2",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        540,
+        245
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "tail",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          630,
+          430
+        ],
+        [
+          800,
+          400
+        ],
+        [
+          820,
+          260
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 12
+    },
+    {
+      "id": "whisker1",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          430,
+          290
+        ],
+        [
+          330,
+          270
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "whisker2",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          570,
+          290
+        ],
+        [
+          670,
+          270
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        450
+      ],
+      "radius": 150,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "head-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        260
+      ],
+      "radius": 120,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "ear1-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          410,
+          190
+        ],
+        [
+          420,
+          80
+        ],
+        [
+          475,
+          175
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "ear2-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          525,
+          175
+        ],
+        [
+          580,
+          80
+        ],
+        [
+          590,
+          200
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "belly-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        470
+      ],
+      "radius": 75,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    }
+  ]
+}

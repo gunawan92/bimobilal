@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_hippo_01",
+  "title": "Hippo",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        510,
+        420
+      ],
+      "radius": 190,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "head",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        360,
+        330
+      ],
+      "radius": 130,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "muzzle",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 3,
+      "center": [
+        300,
+        370
+      ],
+      "radius": 70,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "ear",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 4,
+      "center": [
+        290,
+        235
+      ],
+      "radius": 30,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "foot",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 5,
+      "center": [
+        430,
+        565
+      ],
+      "radius": 45,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "foot2",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 6,
+      "center": [
+        590,
+        565
+      ],
+      "radius": 45,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "eye",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        325,
+        315
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "smile",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          260,
+          410
+        ],
+        [
+          320,
+          425
+        ],
+        [
+          370,
+          405
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        510,
+        420
+      ],
+      "radius": 190,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "head-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        360,
+        330
+      ],
+      "radius": 130,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "muzzle-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        300,
+        370
+      ],
+      "radius": 70,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "ear-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        290,
+        235
+      ],
+      "radius": 30,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "foot-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        430,
+        565
+      ],
+      "radius": 45,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "foot2-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        590,
+        565
+      ],
+      "radius": 45,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    }
+  ]
+}

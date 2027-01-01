@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_giraffe_01",
+  "title": "Giraffe",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 1,
+      "points": [
+        [
+          220,
+          470
+        ],
+        [
+          260,
+          330
+        ],
+        [
+          520,
+          300
+        ],
+        [
+          650,
+          380
+        ],
+        [
+          620,
+          520
+        ],
+        [
+          300,
+          540
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "neck",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 2,
+      "rect": [
+        430,
+        170,
+        95,
+        260
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "head",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 3,
+      "center": [
+        475,
+        130
+      ],
+      "radius": 90,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "leg-left",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 4,
+      "points": [
+        [
+          285,
+          470
+        ],
+        [
+          340,
+          470
+        ],
+        [
+          330,
+          620
+        ],
+        [
+          275,
+          620
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "leg-right",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 5,
+      "points": [
+        [
+          520,
+          470
+        ],
+        [
+          575,
+          470
+        ],
+        [
+          585,
+          620
+        ],
+        [
+          530,
+          620
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "eye",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        450,
+        120
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "horn-left",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          440,
+          55
+        ],
+        [
+          425,
+          25
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 14
+    },
+    {
+      "id": "horn-right",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          500,
+          55
+        ],
+        [
+          515,
+          25
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 14
+    },
+    {
+      "id": "tail",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          620,
+          400
+        ],
+        [
+          720,
+          340
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          220,
+          470
+        ],
+        [
+          260,
+          330
+        ],
+        [
+          520,
+          300
+        ],
+        [
+          650,
+          380
+        ],
+        [
+          620,
+          520
+        ],
+        [
+          300,
+          540
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "neck-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        430,
+        170,
+        95,
+        260
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "head-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        475,
+        130
+      ],
+      "radius": 90,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "leg-left-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          285,
+          470
+        ],
+        [
+          340,
+          470
+        ],
+        [
+          330,
+          620
+        ],
+        [
+          275,
+          620
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "leg-right-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          520,
+          470
+        ],
+        [
+          575,
+          470
+        ],
+        [
+          585,
+          620
+        ],
+        [
+          530,
+          620
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    }
+  ]
+}

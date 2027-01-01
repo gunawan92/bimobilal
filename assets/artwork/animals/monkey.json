@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_monkey_01",
+  "title": "Monkey",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        500,
+        445
+      ],
+      "radius": 155,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "head",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        500,
+        250
+      ],
+      "radius": 125,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "ear-left",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 3,
+      "center": [
+        380,
+        250
+      ],
+      "radius": 45,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "ear-right",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 4,
+      "center": [
+        620,
+        250
+      ],
+      "radius": 45,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "belly",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 5,
+      "center": [
+        500,
+        445
+      ],
+      "radius": 85,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "eye1",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        465,
+        225
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "eye2",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        535,
+        225
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "tail",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          650,
+          410
+        ],
+        [
+          800,
+          420
+        ],
+        [
+          820,
+          560
+        ],
+        [
+          750,
+          600
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 12
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        445
+      ],
+      "radius": 155,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "head-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        250
+      ],
+      "radius": 125,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "ear-left-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        380,
+        250
+      ],
+      "radius": 45,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "ear-right-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        620,
+        250
+      ],
+      "radius": 45,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "belly-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        445
+      ],
+      "radius": 85,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "original_butterfly_01",
+  "title": "Sunny Butterfly",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#F5FBFF",
+  "shapes": [
+    {"id":"sky","layer":"background","type":"rect","rect":[0,0,1000,700],"fill":"#F5FBFF"},
+    {"id":"left-wing","layer":"coloring","type":"polygon","regionId":1,"points":[[485,330],[365,170],[205,180],[275,330],[210,480],[390,455]],"fill":"#FFB4A2"},
+    {"id":"right-wing","layer":"coloring","type":"polygon","regionId":2,"points":[[515,330],[635,170],[795,180],[725,330],[790,480],[610,455]],"fill":"#BDE0FE"},
+    {"id":"body","layer":"coloring","type":"rect","regionId":3,"rect":[475,260,50,240],"fill":"#FFD166"},
+    {"id":"left-wing-outline","layer":"outline","type":"polygon","points":[[485,330],[365,170],[205,180],[275,330],[210,480],[390,455]],"stroke":"#3D405B","strokeWidth":10},
+    {"id":"right-wing-outline","layer":"outline","type":"polygon","points":[[515,330],[635,170],[795,180],[725,330],[790,480],[610,455]],"stroke":"#3D405B","strokeWidth":10},
+    {"id":"body-outline","layer":"outline","type":"rect","rect":[475,260,50,240],"stroke":"#3D405B","strokeWidth":8},
+    {"id":"head","layer":"outline","type":"circle","center":[500,235],"radius":32,"fill":"#FFD166","stroke":"#3D405B","strokeWidth":8},
+    {"id":"antenna-left","layer":"outline","type":"line","points":[[487,210],[450,160]],"stroke":"#3D405B","strokeWidth":8},
+    {"id":"antenna-right","layer":"outline","type":"line","points":[[513,210],[550,160]],"stroke":"#3D405B","strokeWidth":8},
+    {"id":"left-dot","layer":"coloring","regionId":1,"type":"circle","center":[330,270],"radius":28,"fill":"#FDE2E4"},
+    {"id":"right-dot","layer":"coloring","regionId":2,"type":"circle","center":[670,270],"radius":28,"fill":"#CDEAC0"}
+  ]
+}

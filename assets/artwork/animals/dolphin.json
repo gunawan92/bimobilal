@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_dolphin_01",
+  "title": "Dolphin",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 1,
+      "points": [
+        [
+          160,
+          400
+        ],
+        [
+          300,
+          220
+        ],
+        [
+          600,
+          220
+        ],
+        [
+          760,
+          350
+        ],
+        [
+          620,
+          430
+        ],
+        [
+          360,
+          420
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "fin",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 2,
+      "points": [
+        [
+          480,
+          260
+        ],
+        [
+          580,
+          120
+        ],
+        [
+          610,
+          280
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "belly",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          280,
+          360
+        ],
+        [
+          560,
+          330
+        ],
+        [
+          650,
+          390
+        ],
+        [
+          420,
+          430
+        ]
+      ],
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "tail",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 4,
+      "points": [
+        [
+          160,
+          400
+        ],
+        [
+          70,
+          500
+        ],
+        [
+          220,
+          460
+        ],
+        [
+          260,
+          560
+        ],
+        [
+          310,
+          420
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "eye",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        620,
+        270
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "smile",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          675,
+          310
+        ],
+        [
+          720,
+          315
+        ],
+        [
+          750,
+          300
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          160,
+          400
+        ],
+        [
+          300,
+          220
+        ],
+        [
+          600,
+          220
+        ],
+        [
+          760,
+          350
+        ],
+        [
+          620,
+          430
+        ],
+        [
+          360,
+          420
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "fin-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          480,
+          260
+        ],
+        [
+          580,
+          120
+        ],
+        [
+          610,
+          280
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "belly-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          280,
+          360
+        ],
+        [
+          560,
+          330
+        ],
+        [
+          650,
+          390
+        ],
+        [
+          420,
+          430
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "tail-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          160,
+          400
+        ],
+        [
+          70,
+          500
+        ],
+        [
+          220,
+          460
+        ],
+        [
+          260,
+          560
+        ],
+        [
+          310,
+          420
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    }
+  ]
+}

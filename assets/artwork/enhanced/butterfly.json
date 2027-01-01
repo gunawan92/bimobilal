@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "original_butterfly_01",
+  "title": "Sunny Butterfly",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "sky",
+      "layer": "background",
+      "type": "rect",
+      "rect": [
+        0,
+        0,
+        1000,
+        700
+      ],
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "left-wing",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 1,
+      "points": [
+        [
+          490,
+          340
+        ],
+        [
+          430,
+          245
+        ],
+        [
+          355,
+          150
+        ],
+        [
+          215,
+          185
+        ],
+        [
+          275,
+          330
+        ],
+        [
+          220,
+          470
+        ],
+        [
+          405,
+          450
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "right-wing",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 2,
+      "points": [
+        [
+          510,
+          340
+        ],
+        [
+          570,
+          245
+        ],
+        [
+          645,
+          150
+        ],
+        [
+          785,
+          185
+        ],
+        [
+          725,
+          330
+        ],
+        [
+          780,
+          470
+        ],
+        [
+          595,
+          450
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 3,
+      "rect": [
+        470,
+        260,
+        60,
+        250
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "left-wing-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          490,
+          340
+        ],
+        [
+          430,
+          245
+        ],
+        [
+          355,
+          150
+        ],
+        [
+          215,
+          185
+        ],
+        [
+          275,
+          330
+        ],
+        [
+          220,
+          470
+        ],
+        [
+          405,
+          450
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "right-wing-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          510,
+          340
+        ],
+        [
+          570,
+          245
+        ],
+        [
+          645,
+          150
+        ],
+        [
+          785,
+          185
+        ],
+        [
+          725,
+          330
+        ],
+        [
+          780,
+          470
+        ],
+        [
+          595,
+          450
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        470,
+        260,
+        60,
+        250
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "head",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        230
+      ],
+      "radius": 38,
+      "stroke": "#543025",
+      "strokeWidth": 8,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "antenna-left",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          485,
+          205
+        ],
+        [
+          445,
+          150
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "antenna-right",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          515,
+          205
+        ],
+        [
+          555,
+          150
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "left-dot",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        335,
+        270
+      ],
+      "radius": 30,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "right-dot",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        665,
+        270
+      ],
+      "radius": 30,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "eye-left",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        488,
+        225
+      ],
+      "radius": 6,
+      "stroke": "#543025",
+      "strokeWidth": 4,
+      "fill": "#543025"
+    },
+    {
+      "id": "eye-right",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        512,
+        225
+      ],
+      "radius": 6,
+      "stroke": "#543025",
+      "strokeWidth": 4,
+      "fill": "#543025"
+    }
+  ]
+}

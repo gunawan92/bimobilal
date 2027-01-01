@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "founding_flower_01",
+  "title": "Flower",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "petal-left",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        385,
+        290
+      ],
+      "radius": 120,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "petal-right",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        615,
+        290
+      ],
+      "radius": 120,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "petal-top",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        500,
+        180
+      ],
+      "radius": 120,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "petal-bottom",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        500,
+        400
+      ],
+      "radius": 120,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "center",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        500,
+        290
+      ],
+      "radius": 78,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "stem",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 3,
+      "rect": [
+        465,
+        400,
+        70,
+        220
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "leaf",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 4,
+      "points": [
+        [
+          465,
+          500
+        ],
+        [
+          300,
+          450
+        ],
+        [
+          450,
+          540
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "flower-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        290
+      ],
+      "radius": 188,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "center-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        290
+      ],
+      "radius": 78,
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "stem-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        465,
+        400,
+        70,
+        220
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "leaf-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          465,
+          500
+        ],
+        [
+          300,
+          450
+        ],
+        [
+          450,
+          540
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 8
+    }
+  ]
+}

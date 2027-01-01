@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "founding_apple_01",
+  "title": "Apple",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "apple-left",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        430,
+        405
+      ],
+      "radius": 160,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "apple-right",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        570,
+        405
+      ],
+      "radius": 160,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "leaf",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 2,
+      "points": [
+        [
+          510,
+          225
+        ],
+        [
+          665,
+          130
+        ],
+        [
+          610,
+          270
+        ],
+        [
+          545,
+          285
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "left-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        430,
+        405
+      ],
+      "radius": 160,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "right-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        570,
+        405
+      ],
+      "radius": 160,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "leaf-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          510,
+          225
+        ],
+        [
+          665,
+          130
+        ],
+        [
+          610,
+          270
+        ],
+        [
+          545,
+          285
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "stem",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          510,
+          245
+        ],
+        [
+          510,
+          170
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 12
+    },
+    {
+      "id": "highlight",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        390,
+        355
+      ],
+      "radius": 28,
+      "fill": "#FFCC55"
+    }
+  ]
+}

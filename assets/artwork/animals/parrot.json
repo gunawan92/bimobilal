@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_parrot_01",
+  "title": "Parrot",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        500,
+        410
+      ],
+      "radius": 160,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "head",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        500,
+        190
+      ],
+      "radius": 105,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "wing",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          510,
+          310
+        ],
+        [
+          760,
+          390
+        ],
+        [
+          650,
+          540
+        ],
+        [
+          500,
+          470
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "beak",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 4,
+      "points": [
+        [
+          420,
+          200
+        ],
+        [
+          300,
+          250
+        ],
+        [
+          420,
+          280
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "foot",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 5,
+      "points": [
+        [
+          450,
+          555
+        ],
+        [
+          470,
+          555
+        ],
+        [
+          455,
+          620
+        ],
+        [
+          430,
+          620
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "eye",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        530,
+        170
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "feather",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          600,
+          340
+        ],
+        [
+          680,
+          420
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        410
+      ],
+      "radius": 160,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "head-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        190
+      ],
+      "radius": 105,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "wing-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          510,
+          310
+        ],
+        [
+          760,
+          390
+        ],
+        [
+          650,
+          540
+        ],
+        [
+          500,
+          470
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "beak-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          420,
+          200
+        ],
+        [
+          300,
+          250
+        ],
+        [
+          420,
+          280
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "foot-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          450,
+          555
+        ],
+        [
+          470,
+          555
+        ],
+        [
+          455,
+          620
+        ],
+        [
+          430,
+          620
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    }
+  ]
+}

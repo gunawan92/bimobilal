@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "original_geometric_01",
+  "title": "Geometric Garden",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "sun",
+      "layer": "background",
+      "type": "circle",
+      "center": [
+        820,
+        120
+      ],
+      "radius": 78,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "ground",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 1,
+      "rect": [
+        70,
+        550,
+        860,
+        95
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "house",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 2,
+      "rect": [
+        310,
+        310,
+        300,
+        250
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "roof",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          275,
+          315
+        ],
+        [
+          460,
+          140
+        ],
+        [
+          645,
+          315
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "door",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 4,
+      "rect": [
+        425,
+        410,
+        70,
+        150
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "window-left",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 5,
+      "rect": [
+        350,
+        365,
+        70,
+        70
+      ],
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "window-right",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 5,
+      "rect": [
+        500,
+        365,
+        70,
+        70
+      ],
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "flower",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 6,
+      "center": [
+        180,
+        420
+      ],
+      "radius": 42,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "stem",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 7,
+      "rect": [
+        168,
+        450,
+        24,
+        105
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "sun-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        820,
+        120
+      ],
+      "radius": 78,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "ground-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        70,
+        550,
+        860,
+        95
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "house-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        310,
+        310,
+        300,
+        250
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "roof-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          275,
+          315
+        ],
+        [
+          460,
+          140
+        ],
+        [
+          645,
+          315
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "door-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        425,
+        410,
+        70,
+        150
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "window-left-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        350,
+        365,
+        70,
+        70
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "window-right-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        500,
+        365,
+        70,
+        70
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "flower-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        180,
+        420
+      ],
+      "radius": 42,
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "stem-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        168,
+        450,
+        24,
+        105
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 8
+    }
+  ]
+}

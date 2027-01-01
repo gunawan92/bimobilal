@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "families": [
+    {"id": "reds", "name": "Reds", "colors": [
+      {"id": "red_01", "name": "Rose", "hex": "#FADADD"}, {"id": "red_02", "name": "Blush", "hex": "#F7B2C4"}, {"id": "red_03", "name": "Coral", "hex": "#F58F9C"}, {"id": "red_04", "name": "Salmon", "hex": "#F36F72"}, {"id": "red_05", "name": "Red", "hex": "#E53935"}, {"id": "red_06", "name": "Ruby", "hex": "#C62828"}, {"id": "red_07", "name": "Berry", "hex": "#AD1457"}, {"id": "red_08", "name": "Plum", "hex": "#880E4F"}, {"id": "red_09", "name": "Mauve", "hex": "#CE93D8"}
+    ]},
+    {"id": "orange_yellow", "name": "Sunny", "colors": [
+      {"id": "sun_01", "name": "Peach", "hex": "#FFE0B2"}, {"id": "sun_02", "name": "Apricot", "hex": "#FFCC80"}, {"id": "sun_03", "name": "Orange", "hex": "#FF9800"}, {"id": "sun_04", "name": "Tangerine", "hex": "#EF6C00"}, {"id": "sun_05", "name": "Lemon", "hex": "#FFF59D"}, {"id": "sun_06", "name": "Yellow", "hex": "#FDD835"}, {"id": "sun_07", "name": "Gold", "hex": "#F9A825"}, {"id": "sun_08", "name": "Mustard", "hex": "#C49000"}, {"id": "sun_09", "name": "Cream", "hex": "#FFF8E1"}
+    ]},
+    {"id": "greens", "name": "Greens", "colors": [
+      {"id": "green_01", "name": "Mint", "hex": "#C8E6C9"}, {"id": "green_02", "name": "Spring", "hex": "#A5D6A7"}, {"id": "green_03", "name": "Leaf", "hex": "#66BB6A"}, {"id": "green_04", "name": "Green", "hex": "#43A047"}, {"id": "green_05", "name": "Forest", "hex": "#2E7D32"}, {"id": "green_06", "name": "Teal", "hex": "#26A69A"}, {"id": "green_07", "name": "Aqua", "hex": "#80CBC4"}, {"id": "green_08", "name": "Olive", "hex": "#9E9D24"}, {"id": "green_09", "name": "Lime", "hex": "#CDDC39"}
+    ]},
+    {"id": "blues", "name": "Blues", "colors": [
+      {"id": "blue_01", "name": "Ice", "hex": "#E1F5FE"}, {"id": "blue_02", "name": "Sky", "hex": "#81D4FA"}, {"id": "blue_03", "name": "Blue", "hex": "#42A5F5"}, {"id": "blue_04", "name": "Ocean", "hex": "#1E88E5"}, {"id": "blue_05", "name": "Deep Blue", "hex": "#1565C0"}, {"id": "blue_06", "name": "Navy", "hex": "#283593"}, {"id": "blue_07", "name": "Lavender Blue", "hex": "#9FA8DA"}, {"id": "blue_08", "name": "Periwinkle", "hex": "#7986CB"}, {"id": "blue_09", "name": "Turquoise", "hex": "#4DD0E1"}
+    ]},
+    {"id": "purples_pinks", "name": "Purples", "colors": [
+      {"id": "purple_01", "name": "Lilac", "hex": "#E1BEE7"}, {"id": "purple_02", "name": "Violet", "hex": "#CE93D8"}, {"id": "purple_03", "name": "Purple", "hex": "#AB47BC"}, {"id": "purple_04", "name": "Deep Purple", "hex": "#6A1B9A"}, {"id": "purple_05", "name": "Magenta", "hex": "#D81B60"}, {"id": "purple_06", "name": "Pink", "hex": "#EC407A"}, {"id": "purple_07", "name": "Bubblegum", "hex": "#F48FB1"}, {"id": "purple_08", "name": "Orchid", "hex": "#BA68C8"}, {"id": "purple_09", "name": "Grape", "hex": "#4A148C"}
+    ]},
+    {"id": "browns_neutrals", "name": "Earth", "colors": [
+      {"id": "earth_01", "name": "White", "hex": "#FFFFFF"}, {"id": "earth_02", "name": "Cloud", "hex": "#F5F5F5"}, {"id": "earth_03", "name": "Silver", "hex": "#BDBDBD"}, {"id": "earth_04", "name": "Charcoal", "hex": "#616161"}, {"id": "earth_05", "name": "Black", "hex": "#212121"}, {"id": "earth_06", "name": "Sand", "hex": "#FFE0B2"}, {"id": "earth_07", "name": "Brown", "hex": "#8D6E63"}, {"id": "earth_08", "name": "Cocoa", "hex": "#5D4037"}, {"id": "earth_09", "name": "Tan", "hex": "#D7CCC8"}
+    ]}
+  ]
+}

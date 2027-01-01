@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "founding_banana_01",
+  "title": "Banana",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "banana",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 1,
+      "points": [
+        [
+          185,
+          245
+        ],
+        [
+          260,
+          185
+        ],
+        [
+          330,
+          280
+        ],
+        [
+          450,
+          375
+        ],
+        [
+          610,
+          405
+        ],
+        [
+          755,
+          345
+        ],
+        [
+          835,
+          390
+        ],
+        [
+          700,
+          520
+        ],
+        [
+          470,
+          515
+        ],
+        [
+          300,
+          405
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "banana-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          185,
+          245
+        ],
+        [
+          260,
+          185
+        ],
+        [
+          330,
+          280
+        ],
+        [
+          450,
+          375
+        ],
+        [
+          610,
+          405
+        ],
+        [
+          755,
+          345
+        ],
+        [
+          835,
+          390
+        ],
+        [
+          700,
+          520
+        ],
+        [
+          470,
+          515
+        ],
+        [
+          300,
+          405
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "tip-left",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          185,
+          245
+        ],
+        [
+          155,
+          230
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 12
+    },
+    {
+      "id": "tip-right",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          835,
+          390
+        ],
+        [
+          860,
+          415
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 12
+    },
+    {
+      "id": "inner-curve",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          300,
+          330
+        ],
+        [
+          470,
+          440
+        ],
+        [
+          660,
+          455
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 7
+    }
+  ]
+}

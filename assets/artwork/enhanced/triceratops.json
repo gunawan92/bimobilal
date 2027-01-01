@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "founding_triceratops_01",
+  "title": "Triceratops",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 1,
+      "points": [
+        [
+          145,
+          465
+        ],
+        [
+          235,
+          330
+        ],
+        [
+          450,
+          285
+        ],
+        [
+          650,
+          315
+        ],
+        [
+          770,
+          410
+        ],
+        [
+          690,
+          525
+        ],
+        [
+          300,
+          540
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "head",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 2,
+      "points": [
+        [
+          590,
+          300
+        ],
+        [
+          800,
+          275
+        ],
+        [
+          920,
+          365
+        ],
+        [
+          860,
+          475
+        ],
+        [
+          660,
+          455
+        ],
+        [
+          590,
+          390
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "horn-left",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          670,
+          315
+        ],
+        [
+          665,
+          160
+        ],
+        [
+          725,
+          300
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "horn-right",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          780,
+          305
+        ],
+        [
+          825,
+          155
+        ],
+        [
+          840,
+          340
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          145,
+          465
+        ],
+        [
+          235,
+          330
+        ],
+        [
+          450,
+          285
+        ],
+        [
+          650,
+          315
+        ],
+        [
+          770,
+          410
+        ],
+        [
+          690,
+          525
+        ],
+        [
+          300,
+          540
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "head-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          590,
+          300
+        ],
+        [
+          800,
+          275
+        ],
+        [
+          920,
+          365
+        ],
+        [
+          860,
+          475
+        ],
+        [
+          660,
+          455
+        ],
+        [
+          590,
+          390
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "horn-left-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          670,
+          315
+        ],
+        [
+          665,
+          160
+        ],
+        [
+          725,
+          300
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "horn-right-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          780,
+          305
+        ],
+        [
+          825,
+          155
+        ],
+        [
+          840,
+          340
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "frill",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 4,
+      "center": [
+        710,
+        330
+      ],
+      "radius": 80,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "frill-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        710,
+        330
+      ],
+      "radius": 80,
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "eye",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        820,
+        350
+      ],
+      "radius": 13,
+      "stroke": "#543025",
+      "strokeWidth": 5,
+      "fill": "#543025"
+    }
+  ]
+}

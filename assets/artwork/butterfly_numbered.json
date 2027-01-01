@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "artworkId": "butterfly-dev",
+  "palette": {
+    "red": {"label": "Red", "color": "#E53935"},
+    "blue": {"label": "Blue", "color": "#1565C0"},
+    "yellow": {"label": "Yellow", "color": "#F9A825"}
+  },
+  "regions": [
+    {"regionId": 1, "number": 1, "requiredColorId": "red", "anchor": {"x": 2.0, "y": 2.0}, "label": "Left wing"},
+    {"regionId": 2, "number": 2, "requiredColorId": "blue", "anchor": {"x": 8.0, "y": 2.0}, "label": "Right wing"},
+    {"regionId": 3, "number": 3, "requiredColorId": "yellow", "anchor": {"x": 5.0, "y": 4.0}, "label": "Body"}
+  ]
+}

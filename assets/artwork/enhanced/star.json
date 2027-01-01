@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "founding_star_01",
+  "title": "Star",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "star",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 1,
+      "points": [
+        [
+          500,
+          110
+        ],
+        [
+          585,
+          300
+        ],
+        [
+          800,
+          315
+        ],
+        [
+          635,
+          445
+        ],
+        [
+          680,
+          640
+        ],
+        [
+          500,
+          535
+        ],
+        [
+          320,
+          640
+        ],
+        [
+          365,
+          445
+        ],
+        [
+          200,
+          315
+        ],
+        [
+          415,
+          300
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "star-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          500,
+          110
+        ],
+        [
+          585,
+          300
+        ],
+        [
+          800,
+          315
+        ],
+        [
+          635,
+          445
+        ],
+        [
+          680,
+          640
+        ],
+        [
+          500,
+          535
+        ],
+        [
+          320,
+          640
+        ],
+        [
+          365,
+          445
+        ],
+        [
+          200,
+          315
+        ],
+        [
+          415,
+          300
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 12
+    },
+    {
+      "id": "center",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        500,
+        380
+      ],
+      "radius": 70,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "center-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        380
+      ],
+      "radius": 70,
+      "stroke": "#543025",
+      "strokeWidth": 8
+    }
+  ]
+}

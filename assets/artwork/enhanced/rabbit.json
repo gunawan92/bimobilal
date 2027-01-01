@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "founding_rabbit_01",
+  "title": "Rabbit",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        500,
+        450
+      ],
+      "radius": 190,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "ear-left",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 2,
+      "points": [
+        [
+          405,
+          320
+        ],
+        [
+          365,
+          105
+        ],
+        [
+          455,
+          205
+        ],
+        [
+          470,
+          300
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "ear-right",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          595,
+          320
+        ],
+        [
+          635,
+          105
+        ],
+        [
+          545,
+          205
+        ],
+        [
+          530,
+          300
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        450
+      ],
+      "radius": 190,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "left-ear-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          405,
+          320
+        ],
+        [
+          365,
+          105
+        ],
+        [
+          455,
+          205
+        ],
+        [
+          470,
+          300
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "right-ear-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          595,
+          320
+        ],
+        [
+          635,
+          105
+        ],
+        [
+          545,
+          205
+        ],
+        [
+          530,
+          300
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "belly",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        465
+      ],
+      "radius": 85,
+      "stroke": "#543025",
+      "strokeWidth": 8,
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "eye-left",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        445,
+        410
+      ],
+      "radius": 12,
+      "stroke": "#543025",
+      "strokeWidth": 5,
+      "fill": "#543025"
+    },
+    {
+      "id": "eye-right",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        555,
+        410
+      ],
+      "radius": 12,
+      "stroke": "#543025",
+      "strokeWidth": 5,
+      "fill": "#543025"
+    },
+    {
+      "id": "smile",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          475,
+          465
+        ],
+        [
+          500,
+          480
+        ],
+        [
+          525,
+          465
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 7
+    }
+  ]
+}

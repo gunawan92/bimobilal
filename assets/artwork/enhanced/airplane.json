@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "founding_airplane_01",
+  "title": "Airplane",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 1,
+      "points": [
+        [
+          110,
+          365
+        ],
+        [
+          260,
+          325
+        ],
+        [
+          470,
+          300
+        ],
+        [
+          780,
+          325
+        ],
+        [
+          895,
+          365
+        ],
+        [
+          840,
+          415
+        ],
+        [
+          470,
+          415
+        ],
+        [
+          260,
+          395
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "wing",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 2,
+      "points": [
+        [
+          455,
+          345
+        ],
+        [
+          595,
+          160
+        ],
+        [
+          680,
+          165
+        ],
+        [
+          620,
+          360
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "tail",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          270,
+          330
+        ],
+        [
+          190,
+          180
+        ],
+        [
+          250,
+          190
+        ],
+        [
+          355,
+          320
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          110,
+          365
+        ],
+        [
+          260,
+          325
+        ],
+        [
+          470,
+          300
+        ],
+        [
+          780,
+          325
+        ],
+        [
+          895,
+          365
+        ],
+        [
+          840,
+          415
+        ],
+        [
+          470,
+          415
+        ],
+        [
+          260,
+          395
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "wing-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          455,
+          345
+        ],
+        [
+          595,
+          160
+        ],
+        [
+          680,
+          165
+        ],
+        [
+          620,
+          360
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "tail-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          270,
+          330
+        ],
+        [
+          190,
+          180
+        ],
+        [
+          250,
+          190
+        ],
+        [
+          355,
+          320
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "window1",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        410,
+        350
+      ],
+      "radius": 22,
+      "stroke": "#543025",
+      "strokeWidth": 6,
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "window2",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        470,
+        345
+      ],
+      "radius": 22,
+      "stroke": "#543025",
+      "strokeWidth": 6,
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "window3",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        530,
+        345
+      ],
+      "radius": 22,
+      "stroke": "#543025",
+      "strokeWidth": 6,
+      "fill": "#FFF3E1"
+    }
+  ]
+}

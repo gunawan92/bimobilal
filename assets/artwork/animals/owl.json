@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_owl_01",
+  "title": "Owl",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        500,
+        430
+      ],
+      "radius": 170,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "wing1",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 2,
+      "points": [
+        [
+          390,
+          330
+        ],
+        [
+          230,
+          430
+        ],
+        [
+          330,
+          560
+        ],
+        [
+          450,
+          470
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "wing2",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          610,
+          330
+        ],
+        [
+          770,
+          430
+        ],
+        [
+          670,
+          560
+        ],
+        [
+          550,
+          470
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "eye-left",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 4,
+      "center": [
+        440,
+        280
+      ],
+      "radius": 70,
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "eye-right",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 5,
+      "center": [
+        560,
+        280
+      ],
+      "radius": 70,
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "beak",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 6,
+      "points": [
+        [
+          470,
+          330
+        ],
+        [
+          530,
+          330
+        ],
+        [
+          500,
+          390
+        ]
+      ],
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "pupil1",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        440,
+        280
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "pupil2",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        560,
+        280
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "feather",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          450,
+          440
+        ],
+        [
+          500,
+          510
+        ],
+        [
+          550,
+          440
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        430
+      ],
+      "radius": 170,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "wing1-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          390,
+          330
+        ],
+        [
+          230,
+          430
+        ],
+        [
+          330,
+          560
+        ],
+        [
+          450,
+          470
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "wing2-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          610,
+          330
+        ],
+        [
+          770,
+          430
+        ],
+        [
+          670,
+          560
+        ],
+        [
+          550,
+          470
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "eye-left-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        440,
+        280
+      ],
+      "radius": 70,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "eye-right-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        560,
+        280
+      ],
+      "radius": 70,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "beak-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          470,
+          330
+        ],
+        [
+          530,
+          330
+        ],
+        [
+          500,
+          390
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    }
+  ]
+}

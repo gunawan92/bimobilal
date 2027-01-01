@@ -1,0 +1,63 @@
+import 'package:flutter/widgets.dart';
+
+import 'application_preferences.dart';
+
+final class AppStrings {
+  const AppStrings(this.appLanguage);
+  final AppLanguage appLanguage;
+  static AppStrings of(BuildContext context) => AppStrings(AppPreferencesScope.maybeOf(context)?.value.language ?? AppLanguage.english);
+
+  bool get _id => appLanguage == AppLanguage.indonesian;
+  String get appTitle => 'Bimo & Bilal';
+  String get productName => 'Bimo & Bilal — Coloring Book';
+  String get homePrompt => _id ? 'Mau melakukan apa?' : 'What would you like to do?';
+  String get play => _id ? 'Main' : 'Play';
+  String get playSubtitle => _id ? 'Ayo mewarnai!' : 'Let’s color!';
+  String get myArtwork => _id ? 'Karya Saya' : 'My Artwork';
+  String get myArtworkSubtitle => _id ? 'Lihat gambar kamu' : 'See your pictures';
+  String get grownUps => _id ? 'Orang Dewasa' : 'Grown-ups';
+  String get parentSettings => _id ? 'Pengaturan orang dewasa' : 'Parent settings';
+  String get chooseWorld => _id ? 'Pilih dunia' : 'Choose a world';
+  String get about => _id ? 'Tentang aplikasi' : 'About the app';
+  String get aboutDescription => _id ? 'Buku mewarnai Bimo & Bilal' : 'Bimo & Bilal Coloring Book';
+  String get language => _id ? 'Bahasa' : 'Language';
+  String get music => _id ? 'Musik' : 'Music';
+  String get soundEffects => _id ? 'Efek suara' : 'Sound effects';
+  String get english => 'English';
+  String get indonesian => 'Bahasa Indonesia';
+  String get save => _id ? 'Simpan' : 'Save';
+  String get adultCheck => _id ? 'Untuk orang dewasa' : 'For grown-ups';
+  String get adultCheckHint => _id ? 'Jawab soal sederhana untuk membuka pengaturan.' : 'Answer the simple question to open settings.';
+  String get check => _id ? 'Periksa' : 'Check';
+  String get tryAgain => _id ? 'Coba lagi' : 'Try again';
+  String get wrongAnswer => _id ? 'Belum tepat. Coba lagi.' : 'Not quite. Try again.';
+  String get preferencesSaved => _id ? 'Pengaturan tersimpan' : 'Settings saved';
+  String get collectionInfo => _id ? 'Koleksi Pendiri v1.0' : 'Founding Collection v1.0';
+  String get collectionDescription => _id ? '12 gambar asli untuk bermain dan mewarnai.' : '12 original pictures made for coloring and play.';
+  String get audioInactive => _id ? 'Audio akan tersedia setelah aset audio asli ditambahkan.' : 'Audio will be available when original audio assets are added.';
+  String get version => _id ? 'Versi' : 'Version';
+  String get close => _id ? 'Tutup' : 'Close';
+  String get emptyArtwork => _id ? 'Gambar kamu akan muncul di sini.' : 'Your pictures will appear here.';
+  String get deletePictureQuestion => _id ? 'Hapus gambar?' : 'Delete picture?';
+  String get delete => _id ? 'Hapus' : 'Delete';
+  String get cancel => _id ? 'Batal' : 'Cancel';
+  String get back => _id ? 'Kembali' : 'Back';
+  String get brush => _id ? 'Kuas' : 'Brush';
+  String get fill => _id ? 'Isi' : 'Fill';
+  String get erase => _id ? 'Hapus warna' : 'Erase';
+  String get undo => _id ? 'Urungkan' : 'Undo';
+  String get redo => _id ? 'Ulangi' : 'Redo';
+  String get small => _id ? 'Kecil' : 'Small';
+  String get big => _id ? 'Besar' : 'Big';
+  String get inside => _id ? 'Di dalam' : 'Inside';
+  String get free => _id ? 'Bebas' : 'Free';
+  String get fewerColors => _id ? 'Lebih sedikit warna' : 'Fewer colors';
+  String get moreColors => _id ? 'Warna lainnya' : 'More colors';
+  String get done => _id ? 'Selesai' : 'Done';
+  String get allDone => _id ? 'Selesai semua!' : 'All done!';
+  String get finished => _id ? 'Selesai' : 'Finished';
+  String get keepColoring => _id ? 'Lanjut mewarnai' : 'Keep coloring';
+  String get deleteTooltip => _id ? 'Hapus' : 'Delete';
+  String get deletePictureContent => _id ? 'Gambar tersimpan ini akan dihapus. Gambar asli tetap aman.' : 'This saved picture will be removed. Your original coloring page stays safe.';
+  String get artworkUnavailable => _id ? 'Gambar tidak tersedia' : 'Artwork unavailable';
+}

@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "founding_tree_01",
+  "title": "Tree",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "trunk",
+      "layer": "coloring",
+      "type": "rect",
+      "regionId": 1,
+      "rect": [
+        420,
+        350,
+        160,
+        280
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "crown-left",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        350,
+        320
+      ],
+      "radius": 160,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "crown-right",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        650,
+        320
+      ],
+      "radius": 160,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "crown-top",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        500,
+        190
+      ],
+      "radius": 170,
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "fruit-left",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 3,
+      "center": [
+        360,
+        300
+      ],
+      "radius": 24,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "fruit-right",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 3,
+      "center": [
+        640,
+        300
+      ],
+      "radius": 24,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "trunk-outline",
+      "layer": "outline",
+      "type": "rect",
+      "rect": [
+        420,
+        350,
+        160,
+        280
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "crown-left-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        350,
+        320
+      ],
+      "radius": 160,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "crown-right-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        650,
+        320
+      ],
+      "radius": 160,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "crown-top-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        500,
+        190
+      ],
+      "radius": 170,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "fruit-left-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        360,
+        300
+      ],
+      "radius": 24,
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "fruit-right-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        640,
+        300
+      ],
+      "radius": 24,
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "ground",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          260,
+          630
+        ],
+        [
+          740,
+          630
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 12
+    }
+  ]
+}

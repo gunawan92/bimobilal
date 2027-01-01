@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_lion_01",
+  "title": "Lion",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "mane",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 1,
+      "center": [
+        350,
+        300
+      ],
+      "radius": 150,
+      "fill": "#FFCC55"
+    },
+    {
+      "id": "head",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 2,
+      "center": [
+        350,
+        300
+      ],
+      "radius": 95,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          350,
+          380
+        ],
+        [
+          650,
+          370
+        ],
+        [
+          790,
+          500
+        ],
+        [
+          700,
+          560
+        ],
+        [
+          400,
+          540
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "leg1",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 4,
+      "points": [
+        [
+          470,
+          480
+        ],
+        [
+          525,
+          480
+        ],
+        [
+          520,
+          630
+        ],
+        [
+          460,
+          630
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "leg2",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 5,
+      "points": [
+        [
+          650,
+          470
+        ],
+        [
+          705,
+          470
+        ],
+        [
+          730,
+          630
+        ],
+        [
+          670,
+          630
+        ]
+      ],
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "eye1",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        325,
+        285
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "eye2",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        375,
+        285
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "tail",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          760,
+          460
+        ],
+        [
+          880,
+          390
+        ],
+        [
+          900,
+          300
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 12
+    },
+    {
+      "id": "mane-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        350,
+        300
+      ],
+      "radius": 150,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "head-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        350,
+        300
+      ],
+      "radius": 95,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          350,
+          380
+        ],
+        [
+          650,
+          370
+        ],
+        [
+          790,
+          500
+        ],
+        [
+          700,
+          560
+        ],
+        [
+          400,
+          540
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "leg1-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          470,
+          480
+        ],
+        [
+          525,
+          480
+        ],
+        [
+          520,
+          630
+        ],
+        [
+          460,
+          630
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "leg2-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          650,
+          470
+        ],
+        [
+          705,
+          470
+        ],
+        [
+          730,
+          630
+        ],
+        [
+          670,
+          630
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    }
+  ]
+}

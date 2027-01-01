@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "original_geometric_01",
+  "title": "Geometric Garden",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF9F0",
+  "shapes": [
+    {"id":"sun","layer":"background","type":"circle","center":[820,120],"radius":72,"fill":"#FFE08A"},
+    {"id":"ground","layer":"coloring","type":"rect","regionId":1,"rect":[70,560,860,80],"fill":"#D8F3DC"},
+    {"id":"house","layer":"coloring","type":"rect","regionId":2,"rect":[310,300,300,260],"fill":"#BDE0FE"},
+    {"id":"roof","layer":"outline","type":"polygon","points":[[270,305],[460,150],[650,305]],"stroke":"#263238","strokeWidth":10},
+    {"id":"door","layer":"coloring","type":"rect","regionId":3,"rect":[425,410,70,150],"fill":"#F4A261"},
+    {"id":"window-left","layer":"outline","type":"rect","rect":[350,360,70,70],"stroke":"#263238","strokeWidth":8},
+    {"id":"window-right","layer":"outline","type":"rect","rect":[500,360,70,70],"stroke":"#263238","strokeWidth":8},
+    {"id":"stem","layer":"outline","type":"line","points":[[180,560],[180,430]],"stroke":"#2D6A4F","strokeWidth":12},
+    {"id":"flower","layer":"coloring","type":"circle","regionId":4,"center":[180,410],"radius":38,"fill":"#FFAFCC"},
+    {"id":"flower-center","layer":"outline","type":"circle","center":[180,410],"radius":38,"stroke":"#8A2846","strokeWidth":7}
+  ]
+}

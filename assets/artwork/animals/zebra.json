@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_zebra_01",
+  "title": "Zebra",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "body",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 1,
+      "points": [
+        [
+          210,
+          430
+        ],
+        [
+          330,
+          300
+        ],
+        [
+          650,
+          320
+        ],
+        [
+          760,
+          440
+        ],
+        [
+          650,
+          530
+        ],
+        [
+          280,
+          520
+        ]
+      ],
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "head",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 2,
+      "points": [
+        [
+          210,
+          330
+        ],
+        [
+          120,
+          360
+        ],
+        [
+          190,
+          440
+        ],
+        [
+          300,
+          400
+        ],
+        [
+          300,
+          330
+        ]
+      ],
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "mane",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 3,
+      "points": [
+        [
+          290,
+          300
+        ],
+        [
+          350,
+          230
+        ],
+        [
+          390,
+          300
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "leg1",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 4,
+      "points": [
+        [
+          330,
+          470
+        ],
+        [
+          390,
+          470
+        ],
+        [
+          380,
+          620
+        ],
+        [
+          325,
+          620
+        ]
+      ],
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "leg2",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 5,
+      "points": [
+        [
+          570,
+          470
+        ],
+        [
+          630,
+          470
+        ],
+        [
+          640,
+          620
+        ],
+        [
+          580,
+          620
+        ]
+      ],
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "eye",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        205,
+        350
+      ],
+      "radius": 13,
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 6
+    },
+    {
+      "id": "stripe1",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          360,
+          330
+        ],
+        [
+          400,
+          500
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "stripe2",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          450,
+          320
+        ],
+        [
+          480,
+          510
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "stripe3",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          550,
+          330
+        ],
+        [
+          570,
+          510
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "tail",
+      "layer": "outline",
+      "type": "line",
+      "points": [
+        [
+          730,
+          400
+        ],
+        [
+          830,
+          320
+        ]
+      ],
+      "fill": "#543025",
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          210,
+          430
+        ],
+        [
+          330,
+          300
+        ],
+        [
+          650,
+          320
+        ],
+        [
+          760,
+          440
+        ],
+        [
+          650,
+          530
+        ],
+        [
+          280,
+          520
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "head-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          210,
+          330
+        ],
+        [
+          120,
+          360
+        ],
+        [
+          190,
+          440
+        ],
+        [
+          300,
+          400
+        ],
+        [
+          300,
+          330
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "mane-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          290,
+          300
+        ],
+        [
+          350,
+          230
+        ],
+        [
+          390,
+          300
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "leg1-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          330,
+          470
+        ],
+        [
+          390,
+          470
+        ],
+        [
+          380,
+          620
+        ],
+        [
+          325,
+          620
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "leg2-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          570,
+          470
+        ],
+        [
+          630,
+          470
+        ],
+        [
+          640,
+          620
+        ],
+        [
+          580,
+          620
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    }
+  ]
+}

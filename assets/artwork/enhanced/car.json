@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "revision": "2.0.0",
+  "id": "founding_car_01",
+  "title": "Car",
+  "width": 1000,
+  "height": 700,
+  "backgroundColor": "#FFF3E1",
+  "shapes": [
+    {
+      "id": "car-body",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 1,
+      "points": [
+        [
+          130,
+          470
+        ],
+        [
+          185,
+          365
+        ],
+        [
+          355,
+          350
+        ],
+        [
+          430,
+          275
+        ],
+        [
+          650,
+          275
+        ],
+        [
+          735,
+          350
+        ],
+        [
+          850,
+          365
+        ],
+        [
+          900,
+          470
+        ],
+        [
+          860,
+          510
+        ],
+        [
+          170,
+          510
+        ]
+      ],
+      "fill": "#80C6DF"
+    },
+    {
+      "id": "window",
+      "layer": "coloring",
+      "type": "polygon",
+      "regionId": 2,
+      "points": [
+        [
+          420,
+          340
+        ],
+        [
+          475,
+          290
+        ],
+        [
+          615,
+          290
+        ],
+        [
+          685,
+          340
+        ]
+      ],
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "wheel-left",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 3,
+      "center": [
+        300,
+        485
+      ],
+      "radius": 72,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "wheel-right",
+      "layer": "coloring",
+      "type": "circle",
+      "regionId": 3,
+      "center": [
+        730,
+        485
+      ],
+      "radius": 72,
+      "fill": "#FFAC75"
+    },
+    {
+      "id": "body-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          130,
+          470
+        ],
+        [
+          185,
+          365
+        ],
+        [
+          355,
+          350
+        ],
+        [
+          430,
+          275
+        ],
+        [
+          650,
+          275
+        ],
+        [
+          735,
+          350
+        ],
+        [
+          850,
+          365
+        ],
+        [
+          900,
+          470
+        ],
+        [
+          860,
+          510
+        ],
+        [
+          170,
+          510
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "window-outline",
+      "layer": "outline",
+      "type": "polygon",
+      "points": [
+        [
+          420,
+          340
+        ],
+        [
+          475,
+          290
+        ],
+        [
+          615,
+          290
+        ],
+        [
+          685,
+          340
+        ]
+      ],
+      "stroke": "#543025",
+      "strokeWidth": 8
+    },
+    {
+      "id": "wheel-left-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        300,
+        485
+      ],
+      "radius": 72,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "wheel-right-outline",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        730,
+        485
+      ],
+      "radius": 72,
+      "stroke": "#543025",
+      "strokeWidth": 10
+    },
+    {
+      "id": "hub-left",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        300,
+        485
+      ],
+      "radius": 25,
+      "stroke": "#543025",
+      "strokeWidth": 6,
+      "fill": "#FFF3E1"
+    },
+    {
+      "id": "hub-right",
+      "layer": "outline",
+      "type": "circle",
+      "center": [
+        730,
+        485
+      ],
+      "radius": 25,
+      "stroke": "#543025",
+      "strokeWidth": 6,
+      "fill": "#FFF3E1"
+    }
+  ]
+}

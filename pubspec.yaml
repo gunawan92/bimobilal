@@ -1,0 +1,30 @@
+name: kids_coloring
+description: "Independent offline-first children's coloring foundation."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/BB.jpg
+    - assets/artwork/geometric.json
+    - assets/artwork/butterfly.json
+    - assets/artwork/butterfly_regions.json
+    - assets/artwork/butterfly_numbered.json
+    - assets/palette/kids_palette.json
+    - assets/artwork/founding/
+    - assets/artwork/animals/
+    - assets/artwork/enhanced/
